@@ -57,10 +57,10 @@ nav a.nav-link, a.nav-link:visited{
     text-decoration: none;
 }
 a.nav-link:hover{
-    color: rgb(255, 156, 64);
+    color: red;
 }
 a.nav-link:active{
-    color:rgb(149, 89, 0);
+    color:rgb(109, 12, 12);
 }
 a:link{
     color:blue;
