@@ -73,6 +73,8 @@ nav {
    box-shadow: var(--clr-navbar-shadow);
 
    z-index: 1;
+   font-family: var(--ff-secondary);
+   font-size: var(--menu-item-size);
 }
 
 main {
