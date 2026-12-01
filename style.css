@@ -83,6 +83,8 @@ main {
 
    padding-inline: 1rem;
    text-align: left;
+   font-family: var(--ff-secondary);
+   font-size: var(--menu-item-size);
 }
 
 .primary-navigation {
@@ -382,9 +384,11 @@ RESPONSIVITET
 .main-title{
    font-size: 10vw;
    color:var(--clr-secondary);
-   font-family: var(--ff-secondary);
-   font-size: var(--menu-item-size);
+   text-align: center;
    background-image: url(img/page_bg_raw.jpg);
    background-repeat: no-repeat;
    background-size: 100%;
+   margin: 0;
+   min-height: 80vh;
+   min-width: 100vw;
 }
